@@ -220,7 +220,7 @@
         <div class="entrenador-foto" data-rev>
           <div class="entrenador-marco">
             ${ent.foto ? `<img src="${esc(ent.foto)}" alt="${esc(ent.nombre)}, entrenador de ${esc(N)}" loading="lazy">`
-              : `<div class="entrenador-vacio"><img src="img/logo-icono.png" alt="" loading="lazy"><span>Foto próximamente</span></div>`}
+              : `<div class="entrenador-vacio"><img src="img/gold-logo-icono.png" alt="" loading="lazy"><span>Foto próximamente</span></div>`}
           </div>
           <span class="entrenador-chapa">Coach</span>
         </div>
@@ -390,7 +390,7 @@
     $$('.cab-socios').forEach((a) => { if (estatico) a.remove(); });
     const redes = contacto.filter(([h]) => /^https?:/.test(h));
     $('#pie').innerHTML = `
-      <div class="pie-logo"><img src="img/logo.jpg" alt="${esc(N)}" width="600" height="338" loading="lazy"></div>
+      <div class="pie-logo"><img src="img/gold-logo.jpg" alt="${esc(N)}" width="600" height="338" loading="lazy"></div>
       <p class="pie-grande" aria-hidden="true">${esc(N)}</p>
       <div class="pie-fila">
         <span>© ${new Date().getFullYear()} ${esc(N)} Puruándiro · Desarrollado por CodeDMF</span>
