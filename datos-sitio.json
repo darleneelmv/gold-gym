@@ -1,0 +1,217 @@
+{
+  "sitio": {
+    "nombre": "Gold Gym",
+    "ciudad": "Puruándiro",
+    "eslogan": "Transforma tu cuerpo y tu vida.",
+    "descripcion": "Pesas, cardio y asesoría en piso en el Centro de Puruándiro, a un lado de la Casa de la Cultura.",
+    "horario": "Lunes a viernes: 6:00 am a 10:00 pm\nSábado: 7:00 am a 6:00 pm\nDomingo: Cerrado",
+    "telefono": null,
+    "whatsapp": "438 116 7609",
+    "email": null,
+    "direccion": "Calle Galeana #35, Col. Centro, Puruándiro, Mich.",
+    "referencia": "A un lado de la Casa de la Cultura",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Calle%20Galeana%2035%2C%20Centro%2C%20Puru%C3%A1ndiro%2C%20Michoac%C3%A1n",
+    "facebook": null,
+    "instagram": "https://www.instagram.com/__gold.gym/",
+    "tiktok": null,
+    "precio_visita": 30,
+    "precio_visita_estudiante": 25,
+    "pago": "Solo efectivo",
+    "entrenador": {
+      "nombre": "José Fernando López Barajas",
+      "telefono": "438 116 7609",
+      "foto": "img/entrenador.jpg",
+      "rol": "Entrenador · Instructor de piso",
+      "texto": "Te arma tu rutina, te corrige la técnica y te acompaña desde el primer día. Escríbele por WhatsApp para inscribirte o resolver tus dudas.",
+      "especialidades": "Rutinas a tu medida, Técnica en pesas, Principiantes bienvenidos"
+    },
+    "textos": {
+      "intro": true,
+      "hero_titulo": "GOLD",
+      "hero_linea": "Gym · Puruándiro",
+      "marquesina": "Fuerza, Disciplina, Pesas, Cardio, Constancia, Sin excusas",
+      "manifiesto": "Pesas, cardio y asesoría en piso en el *Centro de Puruándiro.* Aquí entrenas *fuerte,* a tu ritmo y *sin excusas.*",
+      "bloque_titulo": "El dolor es temporal.",
+      "bloque_script": "la gloria es eterna",
+      "etiquetas": "Abrimos 6 AM, Pesas y cardio, Asesoría en piso, Precio estudiante, Visita $30, Pago en efectivo",
+      "malteadas_titulo": "Barra y suplementos",
+      "malteadas_texto": "Bebidas frías, creatina, pre-entreno y snacks. Todo en recepción, para antes o después de entrenar.",
+      "cierre_titulo": "Transforma tu cuerpo.",
+      "cierre_script": "y tu vida"
+    }
+  },
+  "planes": [
+    {
+      "nombre": "Semana",
+      "duracion_dias": 7,
+      "precio": 130,
+      "descripcion": "Acceso libre durante 7 días."
+    },
+    {
+      "nombre": "Quincena",
+      "duracion_dias": 15,
+      "precio": 220,
+      "descripcion": "Acceso libre durante 15 días."
+    },
+    {
+      "nombre": "Mes",
+      "duracion_dias": 30,
+      "precio": 330,
+      "descripcion": "Acceso libre durante 30 días."
+    },
+    {
+      "nombre": "Semana estudiante",
+      "duracion_dias": 7,
+      "precio": 120,
+      "descripcion": "Con credencial escolar vigente."
+    },
+    {
+      "nombre": "Quincena estudiante",
+      "duracion_dias": 15,
+      "precio": 190,
+      "descripcion": "Con credencial escolar vigente."
+    },
+    {
+      "nombre": "Mes estudiante",
+      "duracion_dias": 30,
+      "precio": 300,
+      "descripcion": "Con credencial escolar vigente."
+    }
+  ],
+  "precio_visita": 30,
+  "precio_visita_estudiante": 25,
+  "malteadas": [
+    {
+      "id": "bar-creatina",
+      "nombre": "Creatina",
+      "descripcion": "Para ganar fuerza y recuperarte mejor. Llévate tu toma suelta o el bote completo.",
+      "ingredientes": "Suplemento, Toma suelta, Bote completo",
+      "precio": 15,
+      "unidad": "por toma",
+      "extra": "Bote entero $479",
+      "color": "#5E6B7A",
+      "etiqueta": "Suplemento",
+      "imagen": null
+    },
+    {
+      "id": "bar-oxido",
+      "nombre": "Óxido nítrico",
+      "descripcion": "Pre-entreno para llegar con todo a tu rutina. Pide la toma completa o media.",
+      "ingredientes": "Pre-entreno, Antes de entrenar",
+      "precio": 35,
+      "unidad": "toma completa",
+      "extra": "Media toma $20",
+      "color": "#B3261E",
+      "etiqueta": "Pre-entreno",
+      "imagen": null
+    },
+    {
+      "id": "bar-barra",
+      "nombre": "Barra de proteína",
+      "descripcion": "Snack con proteína para antes o después de entrenar.",
+      "ingredientes": "Snack, Proteína",
+      "precio": 12,
+      "unidad": "pieza",
+      "extra": null,
+      "color": "#7A4A24",
+      "etiqueta": "Snack",
+      "imagen": null
+    },
+    {
+      "id": "bar-monster",
+      "nombre": "Monster",
+      "descripcion": "Bebida energética bien fría para tu entrenamiento.",
+      "ingredientes": "Energía, Lata",
+      "precio": 40,
+      "unidad": "lata",
+      "extra": null,
+      "color": "#2E8B3A",
+      "etiqueta": "Energía",
+      "imagen": null
+    },
+    {
+      "id": "bar-electrolit",
+      "nombre": "Electrolit",
+      "descripcion": "Suero para hidratarte y reponer electrolitos.",
+      "ingredientes": "Hidratación, Suero",
+      "precio": 25,
+      "unidad": "botella",
+      "extra": null,
+      "color": "#C2185B",
+      "etiqueta": "Hidratación",
+      "imagen": null
+    },
+    {
+      "id": "bar-volt",
+      "nombre": "Volt",
+      "descripcion": "Bebida energética.",
+      "ingredientes": "Energía",
+      "precio": 25,
+      "unidad": "botella",
+      "extra": null,
+      "color": "#1E5BD8",
+      "etiqueta": null,
+      "imagen": null
+    },
+    {
+      "id": "bar-sport",
+      "nombre": "Sport",
+      "descripcion": "Bebida deportiva para reponer líquidos.",
+      "ingredientes": "Hidratación",
+      "precio": 20,
+      "unidad": "botella",
+      "extra": null,
+      "color": "#E8740C",
+      "etiqueta": null,
+      "imagen": null
+    },
+    {
+      "id": "bar-agua",
+      "nombre": "Agua",
+      "descripcion": "Agua natural para tu rutina.",
+      "ingredientes": "Hidratación",
+      "precio": 15,
+      "unidad": "1 litro",
+      "extra": null,
+      "color": "#2E9BD6",
+      "etiqueta": null,
+      "imagen": null
+    }
+  ],
+  "promociones": [],
+  "novedades": [],
+  "galeria": [
+    {
+      "imagen": "img/gym/maquinas.jpg",
+      "titulo": "Máquinas"
+    },
+    {
+      "imagen": "img/gym/mancuernas.jpg",
+      "titulo": "Mancuernas y discos"
+    },
+    {
+      "imagen": "img/gym/cardio.jpg",
+      "titulo": "Zona de cardio"
+    },
+    {
+      "imagen": "img/gym/pesas-libres.jpg",
+      "titulo": "Bancos y barras"
+    },
+    {
+      "imagen": "img/gym/caminadoras.jpg",
+      "titulo": "Caminadoras"
+    },
+    {
+      "imagen": "img/gym/interior.jpg",
+      "titulo": "Área de pesas"
+    },
+    {
+      "imagen": "img/gym/lona.jpg",
+      "titulo": "El dolor es temporal"
+    },
+    {
+      "imagen": "img/gym/fachada.jpg",
+      "titulo": "Calle Galeana #35"
+    }
+  ]
+}
